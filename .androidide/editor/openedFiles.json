@@ -1,0 +1,50 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Tictactoe/app/src/main/java/com/marjguil/tictactoe/MainActivity.kt",
+      "selection": {
+        "end": {
+          "column": 1,
+          "index": 6527,
+          "line": 207
+        },
+        "start": {
+          "column": 1,
+          "index": 6527,
+          "line": 207
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Tictactoe/app/src/main/res/layout/activity_main.xml",
+      "selection": {
+        "end": {
+          "column": 15,
+          "index": 4943,
+          "line": 132
+        },
+        "start": {
+          "column": 15,
+          "index": 4943,
+          "line": 132
+        }
+      }
+    },
+    {
+      "file": "/storage/emulated/0/AndroidIDEProjects/Tictactoe/app/src/main/res/values/themes.xml",
+      "selection": {
+        "end": {
+          "column": 10,
+          "index": 443,
+          "line": 12
+        },
+        "start": {
+          "column": 10,
+          "index": 443,
+          "line": 12
+        }
+      }
+    }
+  ],
+  "selectedFile": "/storage/emulated/0/AndroidIDEProjects/Tictactoe/app/src/main/res/values/themes.xml"
+}

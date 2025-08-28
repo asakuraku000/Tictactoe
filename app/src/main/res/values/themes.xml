@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+  <!-- Base application theme. -->
+    <!-- Base application theme. -->
+  <style name="Base.AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+    <item name="windowActionBar">true</item>
+    <item name="windowNoTitle">false</item>
+    
+    <!-- Purple ActionBar -->
+    <item name="colorPrimary">#590de3</item>
+    <item name="colorPrimaryDark">#7B1FA2</item>
+    
+  
+  </style>
+
+  <style name="AppTheme" parent="Base.AppTheme" />
+</resources>
